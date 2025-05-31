@@ -22,7 +22,7 @@
 .\" other dealings in this Software without prior written authorization
 .\" from The Open Group.
 .\"
-.TH XKILL 1 __xorgversion__
+.TH XKILL 1 2025-04-05 __xorgversion__
 .SH NAME
 xkill - kill a client by its X resource
 .SH SYNOPSIS
@@ -32,7 +32,6 @@ xkill - kill a client by its X resource
     [\fB\-all\fP] [\fB-help\fP|\fB\-version\fP]
 .fi
 .SH DESCRIPTION
-.PP
 .B Xkill
 is a utility for forcing the X server to close connections to clients.
 This program is very dangerous, but is useful for aborting programs that have
